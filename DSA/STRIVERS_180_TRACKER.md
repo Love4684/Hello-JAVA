@@ -11,7 +11,7 @@ The current public sheet shows **179 problems across 17 modules**. Topic counts 
 
 | # | Topic | Problems | Completed | Progress |
 |---:|---|---:|---:|---:|
-| 1 | Arrays | 12 | 0 | 0% |
+| 1 | Arrays | 12 | 1 | 8.3% |
 | 2 | Hashing | 5 | 0 | 0% |
 | 3 | Binary Search | 13 | 0 | 0% |
 | 4 | Sliding Window and Two Pointers | 9 | 0 | 0% |
@@ -28,7 +28,7 @@ The current public sheet shows **179 problems across 17 modules**. Topic counts 
 | 15 | Strings | 4 | 0 | 0% |
 | 16 | Bit Manipulation | 4 | 0 | 0% |
 | 17 | Mathematics | 1 | 0 | 0% |
-| | **Total** | **179** | **0** | **0%** |
+| | **Total** | **179** | **1** | **0.6%** |
 
 **Why does the tracker start at 0?** A file existing in this repository is not proof that the corresponding TakeUForward problem has been solved and verified. We'll mark completion only after matching the exact sheet problem and reviewing its Java solution.
 
@@ -51,7 +51,7 @@ These files already exist in the repository. They are candidates for matching ag
 |---|---|---|
 | Two Sum | `Array/Two_Sum.md` | Match sheet entry |
 | Kadane's Algorithm | `Array/KadanesAlgorithm_MaximumSubarraySum.md` | Likely sheet match; verify |
-| Majority Element | `Array/MajorityElement_BoyerMoore.md` | Likely sheet match; verify |
+| Majority Element-I | `Array/MajorityElement_BoyerMoore.md` | [x] First-pass note + Java approaches; [LeetCode 169](https://leetcode.com/problems/majority-element/) |
 | Sort Colors | `Array/Sort_Colors.md` | Match sheet entry |
 | Find Missing and Repeated Values | `Array/Find_Missing_and_Repeated_Values.md` | Match sheet entry |
 | Koko Eating Bananas | `Binary_Search/Koko_Eating_Bananas.md` | Match sheet entry |
@@ -110,5 +110,5 @@ Keep one canonical note per problem. Put multiple approaches for the same proble
 
 ---
 
-**Current verified completion: 0 / 179.**  
-**Next action:** Capture the exact topic-wise problem names and map each one to an existing note or a new file before marking progress.
+**Current first-pass documented: 1 / 179.**  
+**Next action:** Continue with Arrays → Linear Scan → Question 2: Kadane's Algorithm. First-pass documentation is tracked separately from independent second-round mastery.
