@@ -77,3 +77,21 @@ Each topic file follows the same layout so revision is fast:
 - **Day 10:** API design & caching (21–22).
 
 > Rule: for every file, first read only the **question title + 30-second answer**. Only dive deeper into files where recall failed.
+
+---
+
+# UPSC Civil Services Examination 2027
+
+The same structured, topic-by-topic learning approach is used for UPSC preparation: beginner-friendly explanations, complete syllabus-mapped condensed notes, diagrams, examples, PYQs, practice, answer writing, and revision.
+
+- [UPSC Preparation Master Index](UPSC/README.md)
+- [Integrated UPSC 2027 Roadmap](UPSC/00_Planning/ROADMAP_2027.md)
+- [Daily and Weekly Study Tracker](UPSC/00_Planning/2027_Study_Tracker.md)
+- [Prelims Study Structure](UPSC/01_Prelims/README.md)
+- [Mains GS Study Structure](UPSC/02_Mains_GS/README.md)
+- [Anthropology Optional](UPSC/03_Anthropology/README.md)
+- [Essay Preparation](UPSC/04_Essay/README.md)
+- [Qualifying Language Papers](UPSC/05_Language_Papers/README.md)
+- [Mains Answer Writing](UPSC/06_Answer_Writing/README.md)
+- [Interview Preparation](UPSC/07_Interview/README.md)
+- [Revision and Tests](UPSC/08_Revision_and_Tests/README.md)
